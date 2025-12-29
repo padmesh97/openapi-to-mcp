@@ -1,0 +1,6 @@
+streamlit
+pyyaml
+fastmcp
+openapi-spec-validator
+httpx
+uvicorn
